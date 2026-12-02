@@ -2,13 +2,14 @@
   "SPY": {
     "bias": "bullish",
     "day": "2026-12-02",
-    "price": 739.72,
+    "price": 738.36,
     "open": 737.44,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 740.26,
     "or_low": 738.02,
     "setups": {
-      "pc_reclaim": true
+      "pc_reclaim": true,
+      "pc_lose": true
     },
     "day_high": 741.32,
     "day_low": 736.7525,
@@ -24,15 +25,21 @@
         "event": "setup",
         "bias": "RECLAIMED PREV CLOSE \u2191",
         "price": 739.64
+      },
+      {
+        "t": "09:20 CT",
+        "event": "setup",
+        "bias": "LOST PREV CLOSE \u2193",
+        "price": 738.36
       }
     ]
   },
   "QQQ": {
     "bias": "bullish",
     "day": "2026-12-02",
-    "price": 666.33,
+    "price": 664.53,
     "open": 664.435,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 668.65,
     "or_low": 664.28,
     "setups": {},
@@ -54,9 +61,9 @@
   "IWM": {
     "bias": "bullish",
     "day": "2026-12-02",
-    "price": 276.83,
+    "price": 276.21,
     "open": 275.35,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 277.21,
     "or_low": 275.29,
     "setups": {
@@ -83,14 +90,16 @@
   "SMH": {
     "bias": "bearish",
     "day": "2026-12-02",
-    "price": 455.51,
+    "price": 453.44,
     "open": 456.76,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 461.84,
     "or_low": 455.67,
-    "setups": {},
+    "setups": {
+      "orb_dn": true
+    },
     "day_high": 462.4,
-    "day_low": 455.12,
+    "day_low": 453.32,
     "history": [
       {
         "t": "08:33 CT",
@@ -115,15 +124,21 @@
         "event": "flip",
         "bias": "bearish",
         "price": 455.51
+      },
+      {
+        "t": "09:20 CT",
+        "event": "setup",
+        "bias": "OPENING RANGE BREAKDOWN \u2193",
+        "price": 453.44
       }
     ]
   },
   "VXX": {
     "bias": "bullish",
     "day": "2026-12-02",
-    "price": 19.56,
+    "price": 19.63,
     "open": 19.84,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "history": [
       {
         "t": "08:33 CT",
@@ -136,9 +151,9 @@
   "MSFT": {
     "bias": "bearish",
     "day": "2026-12-02",
-    "price": 474.19,
+    "price": 472.74,
     "open": 476.115,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 473.53,
     "or_low": 471.01,
     "setups": {
@@ -164,9 +179,9 @@
   "NVDA": {
     "bias": "bearish",
     "day": "2026-12-02",
-    "price": 151.03,
+    "price": 150.45,
     "open": 153.35,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 152.59,
     "or_low": 150.75,
     "setups": {
@@ -192,16 +207,16 @@
   "TSLA": {
     "bias": "bullish",
     "day": "2026-12-02",
-    "price": 422.86,
+    "price": 423.5,
     "open": 419.4925,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 419.61,
     "or_low": 417.2,
     "setups": {
       "orb_up": true,
       "hod_last": 614
     },
-    "day_high": 423,
+    "day_high": 423.9635,
     "day_low": 415.43,
     "history": [
       {
@@ -233,9 +248,9 @@
   "PLTR": {
     "bias": "bullish",
     "day": "2026-12-02",
-    "price": 183.63,
+    "price": 182.62,
     "open": 179.855,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 183.38,
     "or_low": 181.06,
     "setups": {
@@ -261,9 +276,9 @@
   "SPCX": {
     "bias": "bullish",
     "day": "2026-12-02",
-    "price": 138.02,
+    "price": 137.59,
     "open": 135.1475,
-    "updated": "2026-12-02T10:14:57.773424-05:00",
+    "updated": "2026-12-02T10:20:07.625544-05:00",
     "or_high": 138.52,
     "or_low": 136.47,
     "setups": {
