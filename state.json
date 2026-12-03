@@ -2,9 +2,9 @@
   "SPY": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 739.31,
+    "price": 739.33,
     "open": 734.61,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -50,9 +50,9 @@
   "QQQ": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 673.92,
+    "price": 673.69,
     "open": 664.26,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -82,15 +82,15 @@
   "IWM": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 276.62,
+    "price": 276.63,
     "open": 275.535,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "hod_last": 705
     },
-    "day_high": 276.63,
+    "day_high": 276.77,
     "day_low": 273.63,
     "history": [
       {
@@ -122,9 +122,9 @@
   "SMH": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 471.52,
+    "price": 470.98,
     "open": 456.925,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -150,9 +150,9 @@
   "VXX": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 19.27,
+    "price": 19.24,
     "open": 19.700000000000003,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "history": [
       {
         "t": "09:02 CT",
@@ -165,9 +165,9 @@
   "MSFT": {
     "bias": "bearish",
     "day": "2026-12-03",
-    "price": 468.34,
+    "price": 468.42,
     "open": 471.535,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -185,9 +185,9 @@
   "NVDA": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 151,
+    "price": 151.14,
     "open": 148.48,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -249,9 +249,9 @@
   "TSLA": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 428.71,
+    "price": 428.9,
     "open": 421.3975,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -291,9 +291,9 @@
   "PLTR": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 184.46,
+    "price": 184.53,
     "open": 183.8175,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -301,7 +301,7 @@
       "pc_reclaim": true,
       "hod_last": 705
     },
-    "day_high": 184.69,
+    "day_high": 184.8851,
     "day_low": 180.93,
     "history": [
       {
@@ -343,20 +343,21 @@
     ]
   },
   "SPCX": {
-    "bias": "bullish",
+    "bias": "bearish",
     "day": "2026-12-03",
-    "price": 139.04,
+    "price": 138.12,
     "open": 138.9775,
-    "updated": "2026-12-03T11:55:47.329527-05:00",
+    "updated": "2026-12-03T12:00:54.114462-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "pc_reclaim": true,
       "hod_last": 669,
-      "pc_lose": true
+      "pc_lose": true,
+      "lod_last": 720
     },
     "day_high": 140.76,
-    "day_low": 137.93,
+    "day_low": 137.82,
     "history": [
       {
         "t": "09:58 CT",
@@ -375,6 +376,18 @@
         "event": "setup",
         "bias": "LOST PREV CLOSE \u2193",
         "price": 139.83
+      },
+      {
+        "t": "11:00 CT",
+        "event": "flip",
+        "bias": "bearish",
+        "price": 138.12
+      },
+      {
+        "t": "11:00 CT",
+        "event": "setup",
+        "bias": "PRESSING NEW LOWS \u2193",
+        "price": 138.12
       }
     ]
   }
