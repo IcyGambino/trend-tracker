@@ -2,9 +2,9 @@
   "SPY": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 738.76,
+    "price": 739.46,
     "open": 734.61,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -44,9 +44,9 @@
   "QQQ": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 672.92,
+    "price": 673.76,
     "open": 664.26,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -76,15 +76,15 @@
   "IWM": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 276.18,
+    "price": 276.57,
     "open": 275.535,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
-      "hod_last": 622
+      "hod_last": 705
     },
-    "day_high": 276.515,
+    "day_high": 276.57,
     "day_low": 273.63,
     "history": [
       {
@@ -104,15 +104,21 @@
         "event": "setup",
         "bias": "PUSHING NEW HIGHS \u2191",
         "price": 275.97
+      },
+      {
+        "t": "10:45 CT",
+        "event": "setup",
+        "bias": "PUSHING NEW HIGHS \u2191",
+        "price": 276.57
       }
     ]
   },
   "SMH": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 470.12,
+    "price": 471.34,
     "open": 456.925,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -138,9 +144,9 @@
   "VXX": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 19.33,
+    "price": 19.24,
     "open": 19.700000000000003,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "history": [
       {
         "t": "09:02 CT",
@@ -153,9 +159,9 @@
   "MSFT": {
     "bias": "bearish",
     "day": "2026-12-03",
-    "price": 466.65,
+    "price": 467.43,
     "open": 471.535,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -173,9 +179,9 @@
   "NVDA": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 150.1,
+    "price": 150.73,
     "open": 148.48,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -237,9 +243,9 @@
   "TSLA": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 425.35,
+    "price": 426.09,
     "open": 421.3975,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -277,18 +283,19 @@
     ]
   },
   "PLTR": {
-    "bias": "bearish",
+    "bias": "bullish",
     "day": "2026-12-03",
-    "price": 183.4,
+    "price": 184.37,
     "open": 183.8175,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "pc_lose": true,
-      "pc_reclaim": true
+      "pc_reclaim": true,
+      "hod_last": 705
     },
-    "day_high": 184.17,
+    "day_high": 184.42,
     "day_low": 180.93,
     "history": [
       {
@@ -314,15 +321,27 @@
         "event": "setup",
         "bias": "RECLAIMED PREV CLOSE \u2191",
         "price": 183.93
+      },
+      {
+        "t": "10:45 CT",
+        "event": "flip",
+        "bias": "bullish",
+        "price": 184.37
+      },
+      {
+        "t": "10:45 CT",
+        "event": "setup",
+        "bias": "PUSHING NEW HIGHS \u2191",
+        "price": 184.37
       }
     ]
   },
   "SPCX": {
     "bias": "bullish",
     "day": "2026-12-03",
-    "price": 139.59,
+    "price": 139.85,
     "open": 138.9775,
-    "updated": "2026-12-03T11:40:14.509390-05:00",
+    "updated": "2026-12-03T11:45:23.597877-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
