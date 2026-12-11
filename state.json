@@ -1,194 +1,152 @@
 {
   "SPY": {
-    "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 728.71,
-    "open": 733.04,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "bias": null,
+    "day": "2026-12-11",
+    "price": 703.12,
+    "open": 702.85,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 703.12,
+    "or_low": 703.12,
     "setups": {},
-    "day_high": 736.2,
-    "day_low": 725.665,
-    "history": [
-      {
-        "t": "14:48 CT",
-        "event": "open",
-        "bias": "bearish",
-        "price": 727.82
-      }
-    ]
+    "day_high": 703.16,
+    "day_low": 702.83,
+    "history": []
   },
   "QQQ": {
-    "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 655.35,
-    "open": 659.29,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "bias": null,
+    "day": "2026-12-11",
+    "price": 633.81,
+    "open": 633.655,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 633.81,
+    "or_low": 633.81,
     "setups": {},
-    "day_high": 663.93,
-    "day_low": 652.0605,
-    "history": [
-      {
-        "t": "14:48 CT",
-        "event": "open",
-        "bias": "bearish",
-        "price": 654.27
-      }
-    ]
+    "day_high": 633.85,
+    "day_low": 633.53,
+    "history": []
   },
   "_combined": {
-    "state": "confluence-bearish",
-    "day": "2026-12-04"
+    "state": "divergence",
+    "day": "2026-12-11"
   },
   "IWM": {
     "bias": null,
-    "day": "2026-12-04",
-    "price": 276.14,
-    "open": 276.125,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "day": "2026-12-11",
+    "price": 264.06,
+    "open": 263.88,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 264.06,
+    "or_low": 264.06,
     "setups": {},
-    "day_high": 278.25,
-    "day_low": 275.2486,
+    "day_high": 264.07,
+    "day_low": 263.87,
     "history": []
   },
   "SMH": {
-    "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 440.91,
-    "open": 447.04,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "bias": null,
+    "day": "2026-12-11",
+    "price": 416.85,
+    "open": 416.965,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 416.85,
+    "or_low": 416.85,
     "setups": {},
-    "day_high": 448,
-    "day_low": 437.0675,
-    "history": [
-      {
-        "t": "14:48 CT",
-        "event": "open",
-        "bias": "bearish",
-        "price": 440.78
-      }
-    ]
+    "day_high": 417.1,
+    "day_low": 416.712,
+    "history": []
   },
   "VXX": {
-    "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 20.42,
-    "open": 19.615000000000002,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
+    "bias": "bullish",
+    "day": "2026-12-11",
+    "price": 23.14,
+    "open": 23.180000000000003,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
     "history": [
       {
-        "t": "14:48 CT",
+        "t": "08:30 CT",
         "event": "open",
-        "bias": "bearish",
-        "price": 20.51
+        "bias": "bullish",
+        "price": 23.14
       }
     ]
   },
   "MSFT": {
     "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 450.59,
-    "open": 458.63,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "day": "2026-12-11",
+    "price": 436.07,
+    "open": 437,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 436.07,
+    "or_low": 436.07,
     "setups": {},
-    "day_high": 459.16,
-    "day_low": 446.13,
+    "day_high": 437,
+    "day_low": 436,
     "history": [
       {
-        "t": "14:48 CT",
+        "t": "08:30 CT",
         "event": "open",
         "bias": "bearish",
-        "price": 447.89
+        "price": 436.07
       }
     ]
   },
   "NVDA": {
-    "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 138.79,
-    "open": 141.785,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "bias": null,
+    "day": "2026-12-11",
+    "price": 125.33,
+    "open": 125.355,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 125.33,
+    "or_low": 125.33,
     "setups": {},
-    "day_high": 141.785,
-    "day_low": 136.51,
-    "history": [
-      {
-        "t": "14:48 CT",
-        "event": "open",
-        "bias": "bearish",
-        "price": 137.88
-      }
-    ]
+    "day_high": 125.49,
+    "day_low": 125.25,
+    "history": []
   },
   "TSLA": {
-    "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 411.05,
-    "open": 417.2125,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "bias": null,
+    "day": "2026-12-11",
+    "price": 345.96,
+    "open": 345.83,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 345.96,
+    "or_low": 345.96,
     "setups": {},
-    "day_high": 424.57,
-    "day_low": 408.35,
-    "history": [
-      {
-        "t": "14:48 CT",
-        "event": "open",
-        "bias": "bearish",
-        "price": 410.47
-      }
-    ]
+    "day_high": 346,
+    "day_low": 345.51,
+    "history": []
   },
   "PLTR": {
     "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 177.97,
-    "open": 178.3375,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "day": "2026-12-11",
+    "price": 177.79,
+    "open": 178.295,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 177.79,
+    "or_low": 177.79,
     "setups": {},
-    "day_high": 184.395,
-    "day_low": 176.8218,
+    "day_high": 178.295,
+    "day_low": 177.58,
     "history": [
       {
-        "t": "14:48 CT",
+        "t": "08:30 CT",
         "event": "open",
         "bias": "bearish",
-        "price": 177.57
+        "price": 177.79
       }
     ]
   },
   "SPCX": {
-    "bias": "bearish",
-    "day": "2026-12-04",
-    "price": 132.33,
-    "open": 135.555,
-    "updated": "2026-12-04T15:58:17.592593-05:00",
-    "or_high": null,
-    "or_low": null,
+    "bias": null,
+    "day": "2026-12-11",
+    "price": 138.54,
+    "open": 138.67499999999998,
+    "updated": "2026-12-11T09:30:41.837936-05:00",
+    "or_high": 138.54,
+    "or_low": 138.54,
     "setups": {},
-    "day_high": 137.68,
-    "day_low": 130.69,
-    "history": [
-      {
-        "t": "14:48 CT",
-        "event": "open",
-        "bias": "bearish",
-        "price": 131.68
-      }
-    ]
+    "day_high": 138.86,
+    "day_low": 138.45,
+    "history": []
   }
 }
