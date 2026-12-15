@@ -2,9 +2,9 @@
   "SPY": {
     "bias": "bearish",
     "day": "2026-12-15",
-    "price": 695.08,
+    "price": 697.03,
     "open": 701.815,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 699.83,
     "or_low": 697.96,
     "setups": {
@@ -44,9 +44,9 @@
   "QQQ": {
     "bias": "bearish",
     "day": "2026-12-15",
-    "price": 632.02,
+    "price": 634.87,
     "open": 636.93,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 636.91,
     "or_low": 634.04,
     "setups": {
@@ -91,9 +91,9 @@
   "IWM": {
     "bias": "bearish",
     "day": "2026-12-15",
-    "price": 259.12,
+    "price": 259.52,
     "open": 261.105,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 260.83,
     "or_low": 260.33,
     "setups": {
@@ -126,15 +126,16 @@
   "SMH": {
     "bias": "bearish",
     "day": "2026-12-15",
-    "price": 413.26,
+    "price": 416.24,
     "open": 417.97,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 419.12,
     "or_low": 416.16,
     "setups": {
       "lod_last": 604,
       "orb_dn": true,
-      "pc_lose": true
+      "pc_lose": true,
+      "pc_reclaim": true
     },
     "day_high": 422.65,
     "day_low": 411.605,
@@ -168,15 +169,21 @@
         "event": "setup",
         "bias": "LOST PREV CLOSE \u2193",
         "price": 412.87
+      },
+      {
+        "t": "09:25 CT",
+        "event": "setup",
+        "bias": "RECLAIMED PREV CLOSE \u2191",
+        "price": 416.24
       }
     ]
   },
   "VXX": {
     "bias": "bearish",
     "day": "2026-12-15",
-    "price": 23.16,
+    "price": 22.88,
     "open": 22.32,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "history": [
       {
         "t": "08:49 CT",
@@ -189,9 +196,9 @@
   "MSFT": {
     "bias": "bearish",
     "day": "2026-12-15",
-    "price": 430.1,
+    "price": 432.13,
     "open": 432.8325,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 433.46,
     "or_low": 432.51,
     "setups": {
@@ -224,9 +231,9 @@
   "NVDA": {
     "bias": "bearish",
     "day": "2026-12-15",
-    "price": 120.62,
+    "price": 121.47,
     "open": 123.7,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 123,
     "or_low": 122.68,
     "setups": {
@@ -259,9 +266,9 @@
   "TSLA": {
     "bias": "bullish",
     "day": "2026-12-15",
-    "price": 371.76,
+    "price": 372.81,
     "open": 371.07,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 378.04,
     "or_low": 375.5,
     "setups": {
@@ -285,14 +292,16 @@
     ]
   },
   "PLTR": {
-    "bias": "bearish",
+    "bias": "bullish",
     "day": "2026-12-15",
-    "price": 178.36,
+    "price": 179.72,
     "open": 178.68,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 178.26,
     "or_low": 177.6,
-    "setups": {},
+    "setups": {
+      "orb_up": true
+    },
     "day_high": 180.39,
     "day_low": 175.5005,
     "history": [
@@ -301,15 +310,27 @@
         "event": "open",
         "bias": "bearish",
         "price": 178.23
+      },
+      {
+        "t": "09:25 CT",
+        "event": "flip",
+        "bias": "bullish",
+        "price": 179.72
+      },
+      {
+        "t": "09:25 CT",
+        "event": "setup",
+        "bias": "OPENING RANGE BREAKOUT \u2191",
+        "price": 179.72
       }
     ]
   },
   "SPCX": {
     "bias": "bullish",
     "day": "2026-12-15",
-    "price": 148.72,
+    "price": 149,
     "open": 146.74,
-    "updated": "2026-12-15T10:20:41.095185-05:00",
+    "updated": "2026-12-15T10:25:50.846732-05:00",
     "or_high": 149.17,
     "or_low": 147.44,
     "setups": {},
