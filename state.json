@@ -2,9 +2,9 @@
   "SPY": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 716.75,
+    "price": 716.97,
     "open": 703.655,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -30,9 +30,9 @@
   "QQQ": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 664.74,
+    "price": 665.16,
     "open": 649.55,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -62,9 +62,9 @@
   "IWM": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 264.5,
+    "price": 264.53,
     "open": 260.13,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -90,9 +90,9 @@
   "SMH": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 463.98,
+    "price": 464.38,
     "open": 445.449,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -120,7 +120,7 @@
     "day": "2026-12-17",
     "price": 20.87,
     "open": 21.770000000000003,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "history": [
       {
         "t": "11:54 CT",
@@ -133,9 +133,9 @@
   "MSFT": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 440.54,
+    "price": 440.58,
     "open": 429.955,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -153,9 +153,9 @@
   "NVDA": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 137.55,
+    "price": 137.65,
     "open": 129.2925,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -181,9 +181,9 @@
   "TSLA": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 376.7,
+    "price": 377.01,
     "open": 371.8225,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -201,15 +201,15 @@
   "PLTR": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 193.38,
+    "price": 193.57,
     "open": 186.11,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "hod_last": 779
     },
-    "day_high": 193.53,
+    "day_high": 193.66,
     "day_low": 186.11,
     "history": [
       {
@@ -229,9 +229,9 @@
   "SPCX": {
     "bias": "bullish",
     "day": "2026-12-17",
-    "price": 151.2,
+    "price": 151.51,
     "open": 148.4025,
-    "updated": "2026-12-17T13:46:21.918542-05:00",
+    "updated": "2026-12-17T13:51:28.814386-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
