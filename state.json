@@ -2,9 +2,9 @@
   "SPY": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 726.73,
+    "price": 726.48,
     "open": 715.575,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -22,15 +22,15 @@
   "QQQ": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 676.29,
+    "price": 676.94,
     "open": 663.785,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "hod_last": 900
     },
-    "day_high": 677.28,
+    "day_high": 677.82,
     "day_low": 663.33,
     "history": [
       {
@@ -54,9 +54,9 @@
   "IWM": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 266.85,
+    "price": 266.59,
     "open": 264.4675,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -74,9 +74,9 @@
   "SMH": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 468.42,
+    "price": 469.65,
     "open": 459.535,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -84,7 +84,7 @@
       "hod_last": 906,
       "pc_lose": true
     },
-    "day_high": 470,
+    "day_high": 471.09,
     "day_low": 453.92,
     "history": [
       {
@@ -122,9 +122,9 @@
   "VXX": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 19.39,
+    "price": 19.41,
     "open": 20.75,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "history": [
       {
         "t": "11:42 CT",
@@ -137,9 +137,9 @@
   "MSFT": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 451.47,
+    "price": 451.69,
     "open": 443.84,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -165,15 +165,15 @@
   "NVDA": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 140.06,
+    "price": 141.04,
     "open": 136.1875,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "hod_last": 900
     },
-    "day_high": 140.39,
+    "day_high": 141.715,
     "day_low": 134.57,
     "history": [
       {
@@ -193,13 +193,15 @@
   "TSLA": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 389.57,
+    "price": 392.95,
     "open": 375.3075,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
-    "setups": {},
-    "day_high": 393.6,
+    "setups": {
+      "hod_last": 957
+    },
+    "day_high": 393.82,
     "day_low": 374.591,
     "history": [
       {
@@ -207,15 +209,21 @@
         "event": "open",
         "bias": "bullish",
         "price": 390.27
+      },
+      {
+        "t": "14:57 CT",
+        "event": "setup",
+        "bias": "PUSHING NEW HIGHS \u2191",
+        "price": 392.95
       }
     ]
   },
   "PLTR": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 203.2,
+    "price": 204.28,
     "open": 195.2075,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -233,16 +241,16 @@
   "SPCX": {
     "bias": "bullish",
     "day": "2026-12-18",
-    "price": 154.72,
+    "price": 154.76,
     "open": 151.465,
-    "updated": "2026-12-18T15:52:09.873001-05:00",
+    "updated": "2026-12-18T15:57:23.600219-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "pc_reclaim": true,
       "hod_last": 952
     },
-    "day_high": 154.78,
+    "day_high": 155.17,
     "day_low": 148.48,
     "history": [
       {
