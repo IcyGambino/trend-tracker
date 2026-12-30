@@ -2,16 +2,16 @@
   "SPY": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 727.21,
+    "price": 727.79,
     "open": 736.43,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "lod_last": 874
     },
     "day_high": 736.9763,
-    "day_low": 726.98,
+    "day_low": 726.931,
     "history": [
       {
         "t": "13:29 CT",
@@ -30,16 +30,16 @@
   "QQQ": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 665.81,
+    "price": 666.64,
     "open": 676.38,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "lod_last": 874
     },
     "day_high": 677.92,
-    "day_low": 665.49,
+    "day_low": 665.42,
     "history": [
       {
         "t": "13:29 CT",
@@ -62,16 +62,16 @@
   "IWM": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 261.87,
+    "price": 261.95,
     "open": 266.71999999999997,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "lod_last": 874
     },
     "day_high": 266.84,
-    "day_low": 261.78,
+    "day_low": 261.665,
     "history": [
       {
         "t": "13:29 CT",
@@ -90,16 +90,16 @@
   "SMH": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 434.49,
+    "price": 435.34,
     "open": 446.94,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "lod_last": 874
     },
     "day_high": 447.84,
-    "day_low": 434.03,
+    "day_low": 433.95,
     "history": [
       {
         "t": "13:29 CT",
@@ -118,9 +118,9 @@
   "VXX": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 18.4,
+    "price": 18.32,
     "open": 17.930000000000003,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "history": [
       {
         "t": "13:29 CT",
@@ -133,9 +133,9 @@
   "MSFT": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 458.14,
+    "price": 458.58,
     "open": 460.91,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -161,16 +161,16 @@
   "NVDA": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 135.43,
+    "price": 135.71,
     "open": 140.315,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
       "lod_last": 879
     },
     "day_high": 140.4799,
-    "day_low": 135.31,
+    "day_low": 135.24,
     "history": [
       {
         "t": "13:29 CT",
@@ -189,9 +189,9 @@
   "TSLA": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 382.82,
+    "price": 383.6,
     "open": 386.5,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
@@ -209,9 +209,9 @@
   "PLTR": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 208.73,
+    "price": 209.23,
     "open": 209.67,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {
@@ -237,9 +237,9 @@
   "SPCX": {
     "bias": "bearish",
     "day": "2026-12-30",
-    "price": 148.91,
+    "price": 149.36,
     "open": 154.92,
-    "updated": "2026-12-30T14:39:43.521217-05:00",
+    "updated": "2026-12-30T14:44:55.709689-05:00",
     "or_high": null,
     "or_low": null,
     "setups": {},
